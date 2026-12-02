@@ -4,6 +4,7 @@ project(pacman C)
 set(CMAKE_C_STANDARD 11)
 set(CMAKE_C_STANDARD_REQUIRED ON)
 set(CMAKE_POLICY_VERSION_MINIMUM 3.5)
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
 # Raylib (téléchargée automatiquement)
 include(FetchContent)
