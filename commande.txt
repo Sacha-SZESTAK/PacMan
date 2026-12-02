@@ -1,0 +1,23 @@
+pacman -S --needed mingw-w64-ucrt-x86_64-toolchain mingw-w64-ucrt-x86_64-cmake mingw-w64-ucrt-x86_64-ninja
+
+
+
+.vscode/c_cpp_properties.json
+{
+  "configurations": [
+    {
+      "name": "Windows",
+      "compileCommands": "${workspaceFolder}/build/compile_commands.json",
+      "cStandard": "c11",
+      "intelliSenseMode": "windows-gcc-x64",
+      "compilerPath": "C:/msys64/ucrt64/bin/gcc.exe"
+    }
+  ],
+  "version": 4
+}
+
+
+compiler : 
+cmake -B build -G Ninja -DCMAKE_POLICY_VERSION_MINIMUM=3.5
+cmake --build build
+./build/pacman.exe
