@@ -21,3 +21,40 @@ compiler :
 cmake -B build -G Ninja -DCMAKE_POLICY_VERSION_MINIMUM=3.5
 cmake --build build
 ./build/pacman.exe
+
+
+
+
+erreur : 
+SAMSIMAO2025@AMS-MANU16 UCRT64 /c/Users/SAMSIMAO2025/Documents/PacMan
+$ cmake -B build -G Ninja -DCMAKE_POLICY_VERSION_MINIMUM=3.5
+cmake --build build
+./build/pacman.exe
+-- The C compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: C:/msys64/ucrt64/bin/cc.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+CMake Error at C:/msys64/ucrt64/share/cmake/Modules/ExternalProject/shared_internal_commands.cmake:940 (message):
+  error: could not find git for clone of raylib-populate
+Call Stack (most recent call first):
+  C:/msys64/ucrt64/share/cmake/Modules/ExternalProject.cmake:3313 (_ep_add_download_command)
+  CMakeLists.txt:29 (ExternalProject_Add)
+
+
+-- Configuring incomplete, errors occurred!
+
+CMake Error at C:/msys64/ucrt64/share/cmake/Modules/FetchContent.cmake:1921 (message):
+  CMake step for raylib failed: 1
+Call Stack (most recent call first):
+  C:/msys64/ucrt64/share/cmake/Modules/FetchContent.cmake:1622 (__FetchContent_populateSubbuild)
+  C:/msys64/ucrt64/share/cmake/Modules/FetchContent.cmake:2160:EVAL:2 (__FetchContent_doPopulation)
+  C:/msys64/ucrt64/share/cmake/Modules/FetchContent.cmake:2160 (cmake_language)
+  C:/msys64/ucrt64/share/cmake/Modules/FetchContent.cmake:2401 (__FetchContent_Populate)
+  CMakeLists.txt:18 (FetchContent_MakeAvailable)
+
+
+-- Configuring incomplete, errors occurred!
+ninja: error: loading 'build.ninja': GetLastError() = 2
+-bash: ./build/pacman.exe: No such file or directory
