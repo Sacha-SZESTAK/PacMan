@@ -1,15 +1,17 @@
 #include "raylib.h"
+#include "config.h"
+#include "game.h"
 
 int main(void)
 {
-    InitWindow(800, 600, "Pacman");
+    InitWindow(COLONNES * TAILLE, LIGNES * TAILLE + 40, "PacMan");
     SetTargetFPS(60);
 
+    jeu_init();
+
     while (!WindowShouldClose()) {
-        BeginDrawing();
-        ClearBackground(BLACK);
-        DrawText("Ca marche !", 300, 280, 30, YELLOW);
-        EndDrawing();
+        jeu_mettre_a_jour();
+        jeu_dessiner();
     }
 
     CloseWindow();
